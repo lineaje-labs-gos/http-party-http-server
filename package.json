@@ -1,6 +1,6 @@
 {
   "name": "http-server",
-  "version": "14.1.1-lineaje-01",
+  "version": "5.33.0-lineaje-01",
   "description": "A simple zero-configuration command-line http server",
   "main": "./lib/http-server",
   "repository": {
@@ -118,5 +118,11 @@
   "preferGlobal": true,
   "bin": {
     "http-server": "./bin/http-server"
+  },
+  "overrides": {
+    "path-to-regexp": ">=0.2.5"
+  },
+  "resolutions": {
+    "path-to-regexp": ">=0.2.5"
   }
 }
